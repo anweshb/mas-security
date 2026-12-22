@@ -1,0 +1,24 @@
+.venv/
+.conda/
+models/
+data/sycophancy_eval/
+runs/
+logs/
+*.pt
+*.safetensors
+__pycache__/
+
+# internal notes (Claude Code working files, plans, handoffs): kept locally, not on GitHub
+CLAUDE.md
+DECISIONS.md
+HANDOFF.md
+WORK_SUMMARY.md
+TODAY_EXPERIMENTS.md
+WEEK_PLAN_*.md
+npj-roadmap-*.md
+PREREG_*.md
+results/professor_update_*.md
+results/context_for_claude_web_*.md
+.claude/
+notebooks/.ipynb_checkpoints/
+data/
